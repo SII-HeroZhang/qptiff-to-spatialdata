@@ -2,7 +2,7 @@
 
 Compare three ways to segment a CODEX image and trace each protein measurement back to the pixels that produced it.
 
-**[Read the tutorial](workflow.ipynb)** · [Run locally](#run-locally) · [Segmentation code](segment.py)
+**[Read the tutorial](workflow.ipynb)** · [Run locally](#run-locally) · [Segmentation](segment.py) · [Analysis](analysis.py)
 
 ![DAPI and NaK ATP fluorescence beside three sets of cell outlines from the same tissue region](preview.png)
 
