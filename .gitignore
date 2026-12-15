@@ -1,0 +1,9 @@
+# Keep inputs, figures, model weights and local executions out of Git.
+*
+!/.gitignore
+!/README.md
+!/NOTICE
+!/requirements.txt
+!/segment.py
+!/workflow.ipynb
+!/preview.png
